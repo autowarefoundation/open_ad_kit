@@ -1,5 +1,10 @@
 # Autoware Open AD Kit on CES: A Planning Demonstration
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+> Open AD Kit development has moved to [autowarefoundation/openadkit](https://github.com/autowarefoundation/openadkit).
+> For current documentation, see <https://autowarefoundation.github.io/openadkit/>.
+
 The [Open AD Kit](https://autoware.org/open-ad-kit/) is a collaborative project developed by the [Autoware Foundation](https://www.autoware.org/) and its member companies and alliance partners. It aims to bring software-defined best practices to the [Autoware project](https://autowarefoundation.github.io/autoware-documentation/main/) and to enhance the [Autoware ecosystem](https://autoware.org/about/members/) and capabilities by partnering with other organizations that share the goal of creating software-defined vehicles.
 
 The Open AD Kit utilizes Autoware components, which are built using the [ROS2 framework](https://docs.ros.org/en/humble/index.html. ROS2, with its nodes architecture, provides the foundation for having distinct functional containerized runtime modules. Open AD Kit can also communicate with other containerized applications to support various functionalities, such as providing a bi-directional data pipeline and providing up-to-date maps to be consumed within the Open AD Kit application.
